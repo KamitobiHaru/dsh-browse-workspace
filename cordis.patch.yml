@@ -1,0 +1,8 @@
+# dsh-browse-workspace — one Host plugin row.
+# The plugin shadows the read-only picker fact on the Connection service and
+# asks the shipped adaptive picker to re-sample. Connection configuration is
+# untouched, so toggling this bundle never rebuilds the browser transport.
+# Disable this bundle in Plugins to restore the original decision.
+- insert:
+    - id: browse-workspace
+      name: dsh-browse-workspace

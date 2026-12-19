@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Remote workspace picker",
+    "description": "Use the built-in web directory picker instead of a GNOME/native chooser when the web GUI is reached through SSH port forwarding. Connection settings are unchanged; refresh the page after toggling."
+  }
+}
